@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dlsp-neumann-lab"
+version = "0.1.0"
+description = "Pure-Python simulation of the DLSP Neumann-4 / Picard latent-state solvers (arXiv:2612.23076)"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+include = ["dlsp_neumann_lab*"]
